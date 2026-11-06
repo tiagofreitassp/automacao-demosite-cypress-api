@@ -126,7 +126,7 @@ Cypress.Commands.add('excluirConta', () => {
             'Authorization': `Bearer ${token}`
         }
     }).then((response) => {
-        expect(response.status).to.not.eq(200);
+        expect(response.status).to.eq(200);
         cy.log(`Cadastro com o userID '${userId}' foi excluído com sucesso`);
     });
 });

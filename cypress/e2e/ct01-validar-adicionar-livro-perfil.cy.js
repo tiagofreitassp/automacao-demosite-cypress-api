@@ -1,6 +1,7 @@
 /// <reference types="cypress" />
 
 import '../support/commandsAccount'
+import sessionStore from '../support/sessionStore';
 
 const rows = Cypress.expose('excelRows') ? JSON.parse(Cypress.expose('excelRows')) : [];
 

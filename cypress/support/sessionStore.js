@@ -4,6 +4,7 @@ class SessionStore {
   #userID = null;
   #username = null;
   #password = null;
+  #abaDaPlanilha = null;
 
   get apiToken() { return this.#apiToken; }
   set apiToken(value) { this.#apiToken = value; }
@@ -17,11 +18,15 @@ class SessionStore {
   get password() { return this.#password; }
   set password(value) { this.#password = value; }
 
+  get abaDaPlanilha() { return this.#abaDaPlanilha; }
+  set abaDaPlanilha(value) { this.#abaDaPlanilha = value; }
+
   clear() {
     this.#apiToken = null;
     this.#userID = null;
     this.#username = null;
     this.#password = null;
+    this.#abaDaPlanilha = null;
   }
 }
 

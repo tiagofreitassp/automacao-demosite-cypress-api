@@ -1,4 +1,5 @@
 // cypress/plugins/index.js
+import sessionStore from '../support/sessionStore';
 const fs = require('fs');
 const path = require('path');
 const XLSX = require('xlsx');
