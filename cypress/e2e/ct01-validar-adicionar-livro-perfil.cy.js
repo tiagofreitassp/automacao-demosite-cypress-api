@@ -1,6 +1,7 @@
 /// <reference types="cypress" />
 
 import '../support/commandsAccount'
+import '../support/commandsBookStore'
 import sessionStore from '../support/sessionStore';
 
 const rows = Cypress.expose('excelRows') ? JSON.parse(Cypress.expose('excelRows')) : [];
@@ -70,8 +71,14 @@ describe('Cenário 1 - Adicionar livro', () => {
         cy.account(row.USERNAME, row.PASSWORD);
 
         //Adicionar o livro à coleção do usuário
+        cy.adicionarLivroNaColecao(massas.isbn);
+
         //Consultar se livro esta na coleção
+        cy.consultarLivroDaColecao(massas.isbn);
+
         //Excluir livro da coleção do usuário
+        cy.removerLivroDaColecao(massas.isbn);
+        cy.verificarLivroExcluido(massas.isbn);
 
         // Se alguma asserção ou cy.request() falhar, o Cypress interrompe o it()
         // e o afterEach() captura automaticamente o estado 'failed' e o erro.

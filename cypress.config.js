@@ -9,7 +9,7 @@ module.exports = defineConfig({
     embeddedScreenshots: true,
     inlineAssets: true,
     saveAllAttempts: false,
-    overwrite: false // Gera um relatório por execução ou substitui se for true
+    overwrite: true // Gera um relatório por execução ou substitui se for true
   },
   e2e: {
     baseUrl: 'https://demoqa.com',

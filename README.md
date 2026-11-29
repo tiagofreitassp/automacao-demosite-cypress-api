@@ -43,6 +43,7 @@
 
 ## Evidências
 
+- As evidências e relatórios só serão gerados se executar em modo headless (npm run cypress:run)
 - As evidências e relatórios serão salvos no diretório cypress/report.
 - index.html --> Relatório visual HTML (se usar Mochawesome)
 - evidencias/ --> Payloads e logs de cada requisição (JSON)
